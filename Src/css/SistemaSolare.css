@@ -1,0 +1,116 @@
+*{
+    box-sizing:border-box;
+}
+
+
+ 
+h1{
+    text-align:center;
+    font-size:xx-large;
+    font-family:fantasy;
+    font-style:lat in;
+    text-shadow: 2px 2px 2px #e5e5e5ff;
+     color: #fca311ff;
+  font-size: 60px;
+  text-transform: uppercase;
+  word-spacing: 3px;
+     
+    background-color: blue;
+    border:10px solid rgb(199, 195, 195);
+    border-bottom:5px;
+    width:100%;
+    padding: 50px;
+    margin:0;
+ }
+    
+    body{
+    width: 100%;
+    background-color: rgb(199, 195, 195);
+    margin:0;
+    
+}
+
+div.card-container{
+    color:black;
+    font-size:larger;
+    text-align: left; 
+    background-color: #fca311ff;
+    border:10px solid rgb(199, 195, 195);
+    margin:0;
+}
+h2{
+    font-family:'Times New Roman', Times, serif;
+    font-style: italic;
+    background-color: #fca311ff;
+    color:black;
+    text-align:center;
+}
+div.info{
+    font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+    text-align:center;
+    background-color: #fca311ff;
+);
+    color:black;
+}
+ul li{
+    list-style-image:url(../../Assets/img/icons8-pianeta-25.png);
+}
+
+div.planet{
+    border:solid black;
+    width: calc(33.3% - 20px);
+   height: 30%;
+   /*background-color:rgb(199, 195, 195);*/
+    display:inline-block;
+    font-size:larger;
+   margin-left:13px;
+   margin-bottom:13px;
+   
+}
+
+h3{
+    margin:0;
+    padding:10px;
+    text-align: center;
+    border:3px solid black;
+    font-size:larger;
+}
+
+div.card-footer{
+    text-align: center;
+    padding:10px;
+    border-bottom:3px solid black;
+    border-top:3px solid black;
+    font-size:larger;
+}
+
+div.tab{
+    margin-top:10px;
+}
+
+/*div.footer{
+    margin-top:20px;
+    background-color: orange;
+    padding:40px ;
+    
+}*/
+div#footer {
+  background-color: #fca311ff;
+  color: #14213dff;
+}
+
+div#footer-container {
+  padding: 20px;
+}
+
+dt,
+dd {
+  display: inline-block;
+  margin: 0;
+}
+
+dt {
+  min-width: 150px;
+}
+
